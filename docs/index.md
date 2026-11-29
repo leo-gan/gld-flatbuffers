@@ -1,5 +1,7 @@
 # mojo-flatbuffers
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 mojo-flatbuffers is a [FlatBuffers](https://flatbuffers.dev/) serializer written
 in [Mojo](https://www.modular.com/mojo). The runtime and the code generator are
 Mojo. They do not wrap the C++ FlatBuffers library or flatcc.

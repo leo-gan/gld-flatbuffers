@@ -1,6 +1,6 @@
 # mojo-flatbuffers
 
-[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
 
 A from-scratch [FlatBuffers](https://flatbuffers.dev/) implementation for
 [Mojo](https://www.modular.com/mojo). The runtime, the schema front ends, and
